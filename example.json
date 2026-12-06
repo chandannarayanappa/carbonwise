@@ -1,0 +1,18 @@
+{
+  "activities": [
+    {
+      "activity": "Electricity",
+      "unit": "kWh",
+      "baseline": 800,
+      "alternative": 600,
+      "kg_per_unit": 0.4
+    },
+    {
+      "activity": "Travel",
+      "unit": "km",
+      "baseline": 150,
+      "alternative": 220,
+      "kg_per_unit": 0.12
+    }
+  ]
+}
